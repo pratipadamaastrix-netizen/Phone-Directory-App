@@ -46,7 +46,12 @@ SECRET_KEY = 'django-insecure--2-yspnbjp$9&fy(ify)z(&$*t)hwqon$@2*(tqfdioay+w#+8
 DEBUG = True
 
 # Local dev + optional LAN (set e.g. DJANGO_ALLOWED_HOSTS=192.168.1.5 in .env)
-ALLOWED_HOSTS = ["localhost", "127.0.0.1", "[::1]"]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "[::1]",
+    "phone-directory-app-tohr.onrender.com"
+]
 _extra_hosts = os.environ.get("DJANGO_ALLOWED_HOSTS", "").strip()
 if _extra_hosts:
     ALLOWED_HOSTS.extend(h.strip() for h in _extra_hosts.split(",") if h.strip())
