@@ -129,9 +129,9 @@ SMS_LOG_TO_FILE = os.environ.get("SMS_LOG_TO_FILE", "1").lower() in ("1", "true"
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'sarpanch_db',
-        'USER': 'django_user',
-        'PASSWORD': '1234',
+        'NAME': 'sarpanch_directory',
+        'USER': 'root',
+        'PASSWORD': 'Maastrix@123',
         'HOST': 'localhost',
         'PORT': '3306',
     }
